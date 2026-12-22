@@ -584,3 +584,8 @@ the [comparison](#comparison-with-other-rust-expression-evaluators) below for cr
 ## License
 
 [MIT](https://github.com/AlixANNERAUD/nanoexpr/blob/main/LICENSE)
+
+---
+
+Developed by [Alix ANNERAUD](https://alix.anneraud.fr).
+The [project page](https://alix.anneraud.fr/projects/nanoexpr) explains the design choices.
